@@ -1,4 +1,4 @@
-# Main_Code_LineFollower
+# Main_Code_LineFollower (version 1 for A star algo)
 # Walkthrough: PolyMaze 2026 Robot Firmware
 
 This walkthrough documents the final firmware implementation for the **POLYMAZE 2026** competition robot, developed on the **YD-ESP32-S3 N16R8** microcontroller using PlatformIO in VS Code. All code has been successfully integrated, optimized, and validated through compilation.
